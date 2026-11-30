@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0876-middle-of-the-linked-list) |
 | [2182-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/2182-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Math
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0205-isomorphic-strings) |
@@ -456,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0202-happy-number) |
@@ -619,6 +622,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
