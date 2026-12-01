@@ -1,23 +1,22 @@
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
-        int currMax = nums[0];
-        int currMin = nums[0];
+
+        int n = nums.size();
+
         int ans = nums[0];
+        int maxpro = nums[0];
+        int minpro = nums[0];
 
-        for(int i=1; i<nums.size(); i++) {
-            if(nums[i]<0) {
-                swap(currMax,currMin);
+        for(int i=1; i<n; i++) {
+            int tempmax = maxpro;
+            int tempmin = minpro;
 
-            }
+            maxpro = max({nums[i], tempmax * nums[i], tempmin * nums[i]});
+            minpro = min({nums[i], tempmax * nums[i], tempmin * nums[i]});
 
-            currMax = max(nums[i],nums[i]*currMax);
-            currMin = min(nums[i],nums[i]*currMin);
-
-            ans = max(ans, currMax);
+            ans = max(ans , maxpro);
         }
-
         return ans;
-        
     }
 };
