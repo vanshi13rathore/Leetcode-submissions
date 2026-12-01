@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0040-combination-sum-ii) |
 | [0048-rotate-image](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0056-merge-intervals) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0240-search-a-2d-matrix-ii) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0055-jump-game) |
 | [0115-distinct-subsequences](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0118-pascals-triangle) |
