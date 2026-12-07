@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0455-assign-cookies) |
 | [0493-reverse-pairs](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0493-reverse-pairs) |
+| [0503-next-greater-element-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
@@ -555,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0020-valid-parentheses) |
+| [0503-next-greater-element-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0678-valid-parenthesis-string) |
 | [0886-score-of-parentheses](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0886-score-of-parentheses) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0957-minimum-add-to-make-parentheses-valid) |
@@ -663,4 +665,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0986-interval-list-intersections) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
