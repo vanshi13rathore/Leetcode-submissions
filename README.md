@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0739-daily-temperatures) |
 | [0792-binary-search](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0792-binary-search) |
 | [0860-lemonade-change](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0860-lemonade-change) |
 | [0864-image-overlap](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0864-image-overlap) |
@@ -558,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0503-next-greater-element-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0678-valid-parenthesis-string) |
+| [0739-daily-temperatures](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0739-daily-temperatures) |
 | [0886-score-of-parentheses](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0886-score-of-parentheses) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -669,4 +671,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
