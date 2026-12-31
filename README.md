@@ -773,4 +773,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/vanshi13rathore/Leetcode-submissions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
